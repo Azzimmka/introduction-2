@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+            margin: 2rem;
+        }
+        h1 {
+            color: #333;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        p {
+            color: #666;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+        .django-logo {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        .badge {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        .features {
+            margin-top: 2rem;
+            text-align: left;
+        }
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+        .features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        .features li:before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="django-logo">🐍</div>
+        <h1>{{ title }}</h1>
+        <div class="badge">Django 5.2.6</div>
+        <p>{{ message }}</p>
+        
+        <div class="features">
+            <h3>What you've accomplished:</h3>
+            <ul>
+                <li>Set up a Python virtual environment</li>
+                <li>Installed Django framework</li>
+                <li>Created a Django project structure</li>
+                <li>Built your first Django app</li>
+                <li>Configured settings and URL routing</li>
+                <li>Created your first view and template</li>
+            </ul>
+        </div>
+        
+        <p style="margin-top: 2rem; font-style: italic;">
+            Ready to build amazing web applications with Django!
+        </p>
+    </div>
+</body>
+</html>
